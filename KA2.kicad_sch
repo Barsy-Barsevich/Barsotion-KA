@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b8837f52-12fb-4a2e-a6d9-f75daed12f9c")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 10 206)
+		(size 13 12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0c347f15-1db5-4f1e-bba1-bd87ec351c2f")
+		(property "Sheetname" "MCU_IO"
+			(at 10 205.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "KA2_MCU_IO.kicad_sch"
+			(at 10 218.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KA2"
+				(path "/b8837f52-12fb-4a2e-a6d9-f75daed12f9c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 205.74)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4c1a1e4d-0f20-44da-bd51-e43779779f0e")
+		(property "Sheetname" "Power1"
+			(at 76.2 205.0284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "KA2_Power1.kicad_sch"
+			(at 76.2 216.4846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KA2"
+				(path "/b8837f52-12fb-4a2e-a6d9-f75daed12f9c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39 206)
+		(size 13 12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "50a741f5-3031-4c81-883c-f6adfd67786c")
+		(property "Sheetname" "Sensors"
+			(at 39 205.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "KA2_Sensors.kicad_sch"
+			(at 39 218.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KA2"
+				(path "/b8837f52-12fb-4a2e-a6d9-f75daed12f9c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 205.74)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d0059d71-c505-4f26-9742-b5fb90defbf6")
+		(property "Sheetname" "Power2"
+			(at 104.14 205.0284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "KA2_Power2.kicad_sch"
+			(at 104.14 211.4046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "KA2"
+				(path "/b8837f52-12fb-4a2e-a6d9-f75daed12f9c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
